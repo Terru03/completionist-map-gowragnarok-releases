@@ -61,10 +61,10 @@ quarantine reviews).
 
 ## v1.0.0
 
-Release date 2026-11-18. Main ZIP 62,282,024 bytes, SHA-256
-`bfa0dcd6c955b498c7ec839cc2d29a8802db909e65bced59a7d979d0833bb3ca`; custom icon
-tool ZIP 34,671,490 bytes, SHA-256
-`51de8201d6368225d4b59d53e997099490271bcb9dac4e89f06efebdb2903672`. Built from
-source commit `01a65960ec26a257d4863dcafd9e85740feade84` (private source
+Release date 2026-11-18. Main ZIP 62,282,103 bytes, SHA-256
+`cb4ccf7c62de9f2ee558d57a9ddcfe7a455ea3590a1e68a0d5934a148e73fc8a`; custom icon
+tool ZIP 34,672,639 bytes, SHA-256
+`7a2b9146961a19580456dfb9f47be6e5645093ac306052c5af432a746a30ac78`. Built from
+source commit `929d481ca67d813d01affc60ebf0494299cc89f7` (private source
 repository, branch `codex/registered-markers`). The first Nexus upload is the
 manual one-time setup above.
