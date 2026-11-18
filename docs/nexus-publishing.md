@@ -68,3 +68,37 @@ tool ZIP 34,672,639 bytes, SHA-256
 source commit `929d481ca67d813d01affc60ebf0494299cc89f7` (private source
 repository, branch `codex/registered-markers`). The first Nexus upload is the
 manual one-time setup above.
+
+### v1.0.0 upload result
+
+2026-11-18. First website uploads saved; mod page still unpublished. GitHub
+releases repo still private. ZIP sizes and SHA-256 checked against the values
+above before upload. No ZIP or GitHub release change.
+
+- Main: [file #627](https://www.nexusmods.com/godofwarragnarok/mods/315?tab=files&version_history=627),
+  `Completionist Map v1.0.0`, Main category, version `1.0.0`, primary download.
+- Custom icon tool: [file #628](https://www.nexusmods.com/godofwarragnarok/mods/315?tab=files&version_history=628),
+  `Completionist Map v1.0.0 - custom icon tool`, Optional category, version
+  `1.0.0`.
+- Repository variables set and read back:
+  `NEXUSMODS_MOD_ID=29330331664699`, `NEXUSMODS_FILE_ID=8414646`,
+  `NEXUSMODS_ADDON_FILE_ID=8414649`. These are API IDs; `315`, `627` and `628`
+  are legacy page/file numbers. User stored `NEXUSMODS_API_KEY` separately.
+- [Text-only workflow run 44396865464](https://github.com/Terru03/completionist-map-gowragnarok-releases/actions/runs/44396865464),
+  commit `251da998889e45bbac754db8a5a52d731ad0d229`:
+  `release_tag=v1.0.0`, `dry_run=false`, `description_only=true`.
+  Release verification passed. Main file version `1.0.0` and mod page `315`
+  checks passed. Both upload steps skipped; no extra file upload.
+- Run failed at page-text read-back. Nexus v1 returned empty description
+  (`actual_length=0`, `expected_length=4585`) and no matching summary while
+  page was unpublished. No API version IDs reported by failed run.
+- Signed-in edit-page check after run: mod version `1.0.0`; saved summary and
+  saved description match `docs/nexus-description-v1.0.0.*`, with surrounding
+  whitespace trimmed. Visible source editor adds list-closing tags and
+  normalizes blank lines; saved description field matches committed BBCode.
+  No manual text repair needed. API read-back gate remains failed; repeat
+  text-only check after user publishes page.
+- Scan/download state checked on Files tab, 2026-11-18: **both #627 and #628
+  quarantined by automated safety checks**; download controls unavailable.
+  Tool first showed scanning in progress, then quarantine on recheck.
+  No malware clearance or public download availability claimed.

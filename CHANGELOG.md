@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+- 2026-11-18: Record first Nexus uploads #627 (main) and #628 (custom icon
+  tool), API IDs and both files' quarantine state in
+  [publishing notes](docs/nexus-publishing.md#v100-upload-result).
+  Text-only [run 44396865464](https://github.com/Terru03/completionist-map-gowragnarok-releases/actions/runs/44396865464)
+  at commit `251da998889e45bbac754db8a5a52d731ad0d229`: release/version/page
+  checks passed; API text read-back failed with empty text on unpublished
+  page. Signed-in edit-page check confirmed saved text matches Git.
+  Both files quarantined; no malware clearance claimed. No payload change
+  or live game test.
+
 ## 1.0.0 - First public release (2026-11-18)
 
 - 705 markers: 624 map pins in 14 families and 81 Nornir puzzle parts in the
