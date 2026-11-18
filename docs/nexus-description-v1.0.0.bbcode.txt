@@ -1,0 +1,47 @@
+[size=6][b]Completionist Map v1.0.0[/b][/size]
+
+Every collectible on the world map, the compass and in the world: 705 markers. 624 map pins in 14 families, and 81 Nornir puzzle parts (torches, bells, rune flippers and statues) shown in the world near you. Every family has its own icon. Collected items drop off the map. The mod only reads your progress: it never edits your save.
+
+Questions, problems or ideas? Join the Discord: https://discord.gg/URDc8uZmB
+
+[size=4][b]What is marked[/b][/size]
+[list]
+[*][b]Map pins (624):[/b] Wooden Chests 162, Red Chests 152, Legendary Chests 74, Nornir Chests 35, Odin's Ravens 48, Artefacts 24, Lore Markers 35, Lore Scrolls 15, Rune Reads 21, Kvasir's Poems 14, Yggdrasil's Dew 11, Buried Treasure 14, Treasure Maps 10, Nine Realms in Bloom 9.
+[*][b]In the world only (81), the parts of Nornir chest puzzles:[/b] Nornir Torches 39, Nornir Bells 15, Nornir Rune Flippers 15, Nornir Statues 12. They drop off when their Nornir chest is opened.
+[/list]
+
+[size=4][b]Features[/b][/size]
+[list]
+[*][b]World map:[/b] hover a pin to see its name. Collected items, opened chests and killed Ravens drop off the map.
+[*][b]Map filter ([D-pad Right]):[/b] All pins, Counted only (the kinds the game's own region list counts), each family on its own, then No pins.
+[*][b][Square]:[/b] hide or show all of the mod's pins. [b][D-pad Left]:[/b] hide or show the Kratos icon.
+[*][b]Add to Compass ([Triangle] on a pin):[/b] tracked like the game's own markers, at any distance; it drops off by itself once collected.
+[*][b]Nearby markers:[/b] [Triangle] with no pin under the cursor cycles 100 m, 100 m + compass, Off. Uncollected items within that distance show their icon in the world (and on the compass bar). The distance is a setting.
+[*][b]Compass:[/b] markers may sit closer together than in the game (70 % of the game's spacing, a setting), and every marker shows its distance.
+[*][b]Icon styles:[/b] Stone (default) and Stone with background in the main download. Your own 256x256 PNG icons with the optional custom icon tool download: the settings menu builds them at once, and a changed PNG is built and shown on the next game start.
+[*][b]Settings menu:[/b] mod\CompletionistMap-Settings.bat explains every setting and changes it.
+[/list]
+Buttons are named as on a PlayStation controller: [Triangle] is Y on Xbox, [Square] is X. On the keyboard, use the key the map's button bar shows.
+The game shows in-world icons only once the compass is unlocked in the story, and not while you play as Atreus. Map pins show in any case.
+
+[size=4][b]Install (Windows)[/b][/size]
+[list=1]
+[*]Close God of War Ragnarok.
+[*]Extract the ZIP into its own new folder OUTSIDE the game folder, for example Downloads\CompletionistMap-Ragnarok-1.0.0. Do not extract it into the game folder.
+[*]Run Install.bat from that folder. It finds the game (Steam, Epic, other installers, any drive); choose the folder if it asks, and allow the administrator prompt if it appears.
+[*]Start the game and open the world map. No new save is needed.
+[/list]
+Updating: run the new package's Install.bat and keep the completionist_backup folder in the game folder. Your icon style and settings are kept.
+Uninstall: run Uninstall.bat from an extracted package. It puts back the backed-up game files and removes every Completionist file. Your saves are not touched.
+
+[size=4][b]Game versions and stores[/b][/size]
+Made for the game version of Steam build 18979360, from any store, DRM-free copies included. winmm.dll finds every piece of game code it uses by its bytes, not by a fixed address. Install.bat checks GoWR.exe for the compass code the mod's map data needs; if it is missing, the install stops and changes nothing. Please report your game version on the Discord then.
+Played and tested on Steam (Windows), build 18979360. Other stores, DRM-free copies, Steam Deck / Linux and every mod combination are not tested. Steam Deck / Linux scripts are included (see the README in the ZIP).
+
+[size=4][b]Problems[/b][/size]
+Close the game, copy GOWR-Script-Loader.log (game folder) and mod\icon-status.txt, and send them with the area, the steps, your game version, other mods and New Game or New Game+ on the Discord: https://discord.gg/URDc8uZmB
+No antivirus clearance is claimed for winmm.dll; check this file's current review state.
+
+[size=4][b]Credits[/b][/size]
+Author: Terru03. Script Loader: GoWR-Script-Loader by Eiton (MIT).
+Thanks to Haneen, Discord tester, for testing, for ideas, for the badge design of Stone with background and for the stencil markers of the tester builds.
