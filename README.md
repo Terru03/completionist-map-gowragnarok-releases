@@ -1,23 +1,23 @@
 # Completionist Map for God of War Ragnarök
 
-Current release: **[1.0.0](https://github.com/Terru03/completionist-map-gowragnarok-releases/releases/tag/v1.0.0)**, the first public release.
-[Download ZIP](https://github.com/Terru03/completionist-map-gowragnarok-releases/releases/download/v1.0.0/CompletionistMap-Ragnarok-1.0.0.zip) · [Nexus Mods](https://www.nexusmods.com/godofwarragnarok/mods/315?tab=files) · [Discord](https://discord.gg/URDc8uZmB)
+Current release: **[1.0.1](https://github.com/Terru03/completionist-map-gowragnarok-releases/releases/tag/v1.0.1)**: story-aware pins, moved pins, rune totem icons and a log size cap ([release notes](releases/v1.0.1.md)).
+[Download ZIP](https://github.com/Terru03/completionist-map-gowragnarok-releases/releases/download/v1.0.1/CompletionistMap-Ragnarok-1.0.1.zip) · [Nexus Mods](https://www.nexusmods.com/godofwarragnarok/mods/315?tab=files) · [Discord](https://discord.gg/URDc8uZmB)
 
-Collectibles on the world map, the compass and in the world: 705 markers.
-624 map pins in 14 families, and 81 Nornir puzzle parts (torches, bells, rune
-flippers and statues) shown in the world near you. Every family has its own
+Collectibles on the world map, the compass and in the world: 707 markers.
+614 map pins in 14 families, and 93 Nornir puzzle parts (torches, bells, rune
+flippers, statues and rune totems) shown in the world near you. Every family has its own
 icon. Collected items drop off the map. A map filter, nearby markers and a
 settings menu are included. The mod only reads your progress: it never edits
 your save.
 
 ## What is marked
 
-| Map pins (624) | | In the world only (81) | |
+| Map pins (614) | | In the world only (93) | |
 | --- | ---: | --- | ---: |
 | Wooden Chests | 162 | Nornir Torches | 39 |
-| Red Chests | 152 | Nornir Bells | 15 |
-| Legendary Chests | 74 | Nornir Rune Flippers | 15 |
-| Nornir Chests | 35 | Nornir Statues | 12 |
+| Red Chests | 151 | Nornir Bells | 15 |
+| Legendary Chests | 65 | Nornir Rune Flippers | 15 |
+| Nornir Chests | 35 | Nornir Statues and Totems | 24 |
 | Odin's Ravens | 48 | | |
 | Artefacts | 24 | | |
 | Lore Markers | 35 | | |
@@ -39,6 +39,12 @@ Buttons are named as on a PlayStation controller: `[Triangle]` is Y on Xbox,
 
 - **World map:** every pin has its family icon; hover one to see its name.
   Collected items, opened chests and killed Ravens drop off the map.
+- **Story-aware pins:** items the story unlocks later (the red chests in the
+  chunks of Asgard, the Muspelheim rune read, the Jotunheim flower, a Vanaheim
+  chest and one Midgard Raven) show only once the story unlocks them, on the
+  map, in the world and on the compass. After the main story, uncollected
+  Jotunheim pins outside the Ironwood treehouse are hidden, since they can no
+  longer be reached.
 - **`[D-pad Right]`:** map filter. All pins, Counted only (the kinds the
   game's own region list counts), each family on its own, then No pins.
 - **`[Square]`:** hide or show all of the mod's pins (on a quest marker it is
@@ -63,7 +69,7 @@ and not while you play as Atreus. Map pins show in any case.
 - **Stone with background:** the stone glyphs on coloured badges with a dark
   border.
 - **Your own icons:** 256x256 PNGs, with the small custom icon tool download
-  (`CompletionistMap-Ragnarok-1.0.0-custom-icon-tool.zip`). Choose them in the
+  (`CompletionistMap-Ragnarok-1.0.1-custom-icon-tool.zip`). Choose them in the
   settings menu, which builds them right away. Change a PNG later and the next
   game start builds and shows it.
 
@@ -72,9 +78,9 @@ Choose the style in the settings menu; it shows from the next game start.
 ## Install or update (Windows)
 
 1. Close God of War Ragnarök.
-2. Extract `CompletionistMap-Ragnarok-1.0.0.zip` into its own new folder
+2. Extract `CompletionistMap-Ragnarok-1.0.1.zip` into its own new folder
    **outside** the game folder, for example
-   `Downloads\CompletionistMap-Ragnarok-1.0.0`.
+   `Downloads\CompletionistMap-Ragnarok-1.0.1`.
 3. Run `Install.bat` from that folder. It finds the game (Steam, Epic, other
    installers, any drive); choose the folder if it asks, and allow the
    administrator prompt if it appears.
@@ -98,8 +104,9 @@ copies, Steam Deck / Linux and every mod combination are not tested.
 
 ## Logs and problems
 
-`GOWR-Script-Loader.log` in the game folder holds what the mod did, and
-`mod\icon-status.txt` the icon style. Close the game, copy both, and send them
+`GOWR-Script-Loader.log` in the game folder holds what the mod did (at 5 MB it
+moves to `GOWR-Script-Loader.1.log` and a new one starts), and
+`mod\icon-status.txt` the icon style. Close the game, copy these files, and send them
 with the area, the steps, your game version, other mods and New Game or New
 Game+ on the [Discord](https://discord.gg/URDc8uZmB).
 
@@ -118,4 +125,4 @@ Author: Terru03. Script Loader: GoWR-Script-Loader by Eiton (MIT).
 Thanks to Haneen, Discord tester, for testing, for ideas, for the badge design
 of Stone with background and for the stencil markers of the tester builds.
 
-[CHANGELOG](CHANGELOG.md) · [Release notes](releases/v1.0.0.md)
+[CHANGELOG](CHANGELOG.md) · Release notes: [1.0.1](releases/v1.0.1.md), [1.0.0](releases/v1.0.0.md)

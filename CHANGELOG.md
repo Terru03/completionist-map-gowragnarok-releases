@@ -12,6 +12,26 @@
   Both files quarantined; no malware clearance claimed. No payload change
   or live game test.
 
+## 1.0.1 - Story-aware pins and fixes (2026-12-02)
+
+- Story-aware pins: items the story unlocks later (the red chests in the
+  chunks of Asgard, the Muspelheim rune read, the Jotunheim flower, a Vanaheim
+  chest and one Midgard Raven) show only once the story unlocks them, on the
+  map, in the world and on the compass.
+- After the main story, uncollected Jotunheim pins outside the Ironwood
+  treehouse are hidden, since they can no longer be reached.
+- Nornir rune totems of 4 Nornir chests (12) show in the world like the other
+  puzzle parts.
+- Pins moved: two Alfheim Well chests (6 m too high) and a Svartalfheim
+  Applecore chest (600 m off).
+- Removed: the 9 Muspelheim trial reward chests and one unreachable Vanaheim
+  eastern jungle chest. 707 markers: 614 map pins and 93 puzzle parts.
+- `GOWR-Script-Loader.log` stops at 5 MB and moves to
+  `GOWR-Script-Loader.1.log`; the uninstaller keeps both.
+- Built from source commit `a245731c02dd0f38c50b3d7dea333e1279039921`
+  (build nearby-v53). Live checks of the Jotunheim hide and the totem icons
+  are still pending. [Release notes](releases/v1.0.1.md).
+
 ## 1.0.0 - First public release (2026-11-18)
 
 - 705 markers: 624 map pins in 14 families and 81 Nornir puzzle parts in the

@@ -1,2 +1,2 @@
-cb4ccf7c62de9f2ee558d57a9ddcfe7a455ea3590a1e68a0d5934a148e73fc8a  CompletionistMap-Ragnarok-1.0.0.zip
-7a2b9146961a19580456dfb9f47be6e5645093ac306052c5af432a746a30ac78  CompletionistMap-Ragnarok-1.0.0-custom-icon-tool.zip
+3f34306111d7aaf022f62dca8411ae3440ab419d1d73d55165ab6bb39413dced  CompletionistMap-Ragnarok-1.0.1.zip
+a53c7187e0bacd11f96ef3517123873f2c24da938b1f524db02abe37cd4c937d  CompletionistMap-Ragnarok-1.0.1-custom-icon-tool.zip

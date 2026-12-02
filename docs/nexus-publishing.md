@@ -102,3 +102,17 @@ above before upload. No ZIP or GitHub release change.
   quarantined by automated safety checks**; download controls unavailable.
   Tool first showed scanning in progress, then quarantine on recheck.
   No malware clearance or public download availability claimed.
+
+## v1.0.1
+
+Release date 2026-12-02. Main ZIP 62,294,555 bytes, SHA-256
+`3f34306111d7aaf022f62dca8411ae3440ab419d1d73d55165ab6bb39413dced`; custom icon
+tool ZIP 34,672,638 bytes, SHA-256
+`a53c7187e0bacd11f96ef3517123873f2c24da938b1f524db02abe37cd4c937d`. Built
+2026-11-29 (build nearby-v53) from the tree recorded in source commit
+`a245731c02dd0f38c50b3d7dea333e1279039921` (private source repository, merged
+into its `main` as `36d858960ec771355346038743d8b8d52191ba3d`). Before
+publishing, `verify-nexus-release.py v1.0.1` and
+`sync-nexus-description.py v1.0.1 --dry-run` passed locally on the exact ZIPs.
+The GitHub release triggers the Nexus upload of both files as new versions of
+the existing main and optional files.

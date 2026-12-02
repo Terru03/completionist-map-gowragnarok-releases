@@ -11,17 +11,17 @@ backed up and put back on uninstall.
 Check the package SHA-256 against [SHA256SUMS.txt](SHA256SUMS.txt). In PowerShell:
 
 ```powershell
-Get-FileHash -LiteralPath '.\CompletionistMap-Ragnarok-1.0.0.zip' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\CompletionistMap-Ragnarok-1.0.1.zip' -Algorithm SHA256
 ```
 
 ## Install (Windows)
 
 1. Close God of War Ragnarök.
-2. Download `CompletionistMap-Ragnarok-1.0.0.zip` from the
-   [current release](https://github.com/Terru03/completionist-map-gowragnarok-releases/releases/tag/v1.0.0)
+2. Download `CompletionistMap-Ragnarok-1.0.1.zip` from the
+   [current release](https://github.com/Terru03/completionist-map-gowragnarok-releases/releases/tag/v1.0.1)
    or the [Nexus Files tab](https://www.nexusmods.com/godofwarragnarok/mods/315?tab=files).
 3. Extract it into its own new folder **outside** the game folder, for example
-   `Downloads\CompletionistMap-Ragnarok-1.0.0`. Do not extract it into the game
+   `Downloads\CompletionistMap-Ragnarok-1.0.1`. Do not extract it into the game
    folder, do not copy its files there yourself, and do not run `Install.bat`
    from inside the ZIP.
 4. Run `Install.bat` from that folder. It finds the game (Steam, Epic, other
@@ -38,7 +38,7 @@ install as above.
 
 ## Your own icons (optional)
 
-1. Download `CompletionistMap-Ragnarok-1.0.0-custom-icon-tool.zip` and leave it
+1. Download `CompletionistMap-Ragnarok-1.0.1-custom-icon-tool.zip` and leave it
    zipped in Downloads, Desktop or Documents.
 2. Put your 256x256 PNG files in `mod\icon-packs\custom` in the game folder
    (file names in `mod\icon-packs\README.md`; any icon left out uses the stone
@@ -80,4 +80,4 @@ the backed-up game files, removes every Completionist file (also unchanged
 add-on files and the files the mod made) and the art entry from
 `exec\boot-options.json`. Saves are not touched. A file another program changed
 since the install is kept, with its backup, for you to check.
-`GOWR-Script-Loader.log` stays, for bug reports.
+`GOWR-Script-Loader.log` and `GOWR-Script-Loader.1.log` stay, for bug reports.
