@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- 2026-12-02: 1.0.1 uploaded to Nexus by
+  [run 46912375570](https://github.com/Terru03/completionist-map-gowragnarok-releases/actions/runs/46912375570)
+  (both files); page text read-back failed again while the mod page is
+  unpublished. Details in [publishing notes](docs/nexus-publishing.md#v101-upload-result).
 - 2026-11-18: Record first Nexus uploads #627 (main) and #628 (custom icon
   tool), API IDs and both files' quarantine state in
   [publishing notes](docs/nexus-publishing.md#v100-upload-result).

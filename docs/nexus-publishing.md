@@ -116,3 +116,23 @@ publishing, `verify-nexus-release.py v1.0.1` and
 `sync-nexus-description.py v1.0.1 --dry-run` passed locally on the exact ZIPs.
 The GitHub release triggers the Nexus upload of both files as new versions of
 the existing main and optional files.
+
+### v1.0.1 upload result
+
+2026-12-02. The `release` run 46912209448 started on the tag before the
+1.0.1 docs were pushed (the push was rejected behind `5e7f68d`); it verified
+both packages and stopped at the missing page text, before any upload. Tag
+`v1.0.1` was moved to `0279aae` (the release and its assets are unchanged).
+
+- [Workflow run 46912375570](https://github.com/Terru03/completionist-map-gowragnarok-releases/actions/runs/46912375570),
+  `workflow_dispatch` at `0279aae`, `release_tag=v1.0.1`, `dry_run=false`:
+  package verification, page-text validation and the version check passed;
+  **main ZIP and custom icon tool ZIP uploaded** ("File uploaded successfully
+  to NexusMods" for both). The page identity check saw mod version `1.0.1`.
+- Page text: PATCH sent; v1 read-back again empty (`actual_length=0`,
+  `expected_length=5554`), so the step failed and the run shows failure. No
+  version IDs recorded (the Record result step was skipped).
+- Public mod page checked 2026-12-02 (signed out): "Not published". The page
+  is still unpublished, which explains the empty read-back. Scan state of the
+  new file versions not checked.
+
