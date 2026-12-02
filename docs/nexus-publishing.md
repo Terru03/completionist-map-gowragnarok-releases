@@ -135,4 +135,12 @@ both packages and stopped at the missing page text, before any upload. Tag
 - Public mod page checked 2026-12-02 (signed out): "Not published". The page
   is still unpublished, which explains the empty read-back. Scan state of the
   new file versions not checked.
+- Later 2026-12-02: the user published the mod page. Public view (signed out)
+  shows main file `Completionist Map v1.0.1` (version 1.0.1, uploaded
+  02 Dec 2026) and the optional custom icon tool v1.0.1; **both files show
+  quarantined by automated safety checks**. No malware clearance claimed.
+- [Text-only run 46914244012](https://github.com/Terru03/completionist-map-gowragnarok-releases/actions/runs/46914244012)
+  at `6d3ffee`, `description_only=true`: **passed**. Page text read back and
+  verified; main file version ID `29330331665035`, legacy file `651`.
+- This repository made public after the page was published (user request).
 

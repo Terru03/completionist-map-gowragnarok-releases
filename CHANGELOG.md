@@ -6,6 +6,10 @@
   [run 46912375570](https://github.com/Terru03/completionist-map-gowragnarok-releases/actions/runs/46912375570)
   (both files); page text read-back failed again while the mod page is
   unpublished. Details in [publishing notes](docs/nexus-publishing.md#v101-upload-result).
+- 2026-12-02: Nexus mod page published by the author; text-only
+  [run 46914244012](https://github.com/Terru03/completionist-map-gowragnarok-releases/actions/runs/46914244012)
+  verified the page text. Both 1.0.1 files are quarantined on Nexus for now.
+  This repository is public from today.
 - 2026-11-18: Record first Nexus uploads #627 (main) and #628 (custom icon
   tool), API IDs and both files' quarantine state in
   [publishing notes](docs/nexus-publishing.md#v100-upload-result).
