@@ -155,3 +155,19 @@ tool ZIP 34,761,610 bytes, SHA-256
 branch `codex/registered-markers`). Before publishing,
 `verify-nexus-release.py v1.1.0` (simulated release) and
 `sync-nexus-description.py v1.1.0 --dry-run` passed locally on the exact ZIPs.
+
+### v1.1.0 upload result
+
+2026-12-22, tag `v1.1.0` at `c8a65cc`.
+
+- [Run 51087024962](https://github.com/Terru03/completionist-map-gowragnarok-releases/actions/runs/51087024962) (release event):
+  package, page-text and version checks passed; **main ZIP and custom icon tool
+  ZIP uploaded**. The page text step failed: v1 still returned the 1.0.1 text
+  after the PATCH.
+- [Text-only run 51087353977](https://github.com/Terru03/completionist-map-gowragnarok-releases/actions/runs/51087353977)
+  one minute later: same stale read-back. The public page (signed out) already
+  showed the 1.1.0 text then.
+- [Text-only run 51087616059](https://github.com/Terru03/completionist-map-gowragnarok-releases/actions/runs/51087616059):
+  **passed**. Main file version ID `29330331665067`, legacy file `683`.
+- Public Files tab (signed out): both files listed as 1.1.0, "not yet available
+  for download. Virus scanning is in progress". No malware clearance claimed.

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- 2026-12-22: 1.1.0 uploaded to Nexus by
+  [run 51087024962](https://github.com/Terru03/completionist-map-gowragnarok-releases/actions/runs/51087024962)
+  (both files); page text verified by text-only
+  [run 51087616059](https://github.com/Terru03/completionist-map-gowragnarok-releases/actions/runs/51087616059).
+  Both files wait for the Nexus virus scan. Details in
+  [publishing notes](docs/nexus-publishing.md#v110-upload-result).
 - 2026-12-02: 1.0.1 uploaded to Nexus by
   [run 46912375570](https://github.com/Terru03/completionist-map-gowragnarok-releases/actions/runs/46912375570)
   (both files); page text read-back failed again while the mod page is
