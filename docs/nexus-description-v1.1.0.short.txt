@@ -1,0 +1,1 @@
+Every collectible on the world map, the compass and in the world: 726 markers (633 map pins in 19 families and 93 Nornir puzzle parts). Story-aware pins, map filter, several markers on the compass at once, nearby markers, icon styles (or your own icons) and a settings menu. Any store. No save edits.

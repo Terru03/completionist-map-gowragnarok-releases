@@ -20,6 +20,19 @@
   Both files quarantined; no malware clearance claimed. No payload change
   or live game test.
 
+## 1.1.0 - New favor pins and multi-marker compass (2026-12-22)
+
+- 19 new map pins in 5 new families, each with its own icon: Lost Lindwyrms
+  (6), Seasonal Stags (4), Stew Ingredients (4), Lost Pages (4) and the secret
+  dragon (1). 726 markers: 633 map pins in 19 families and 93 puzzle parts.
+- Several markers on the compass at once: 5 by default, 1 to 20 in the settings
+  menu. The text at the map cursor counts them ("Add to Compass 2/5"); a full
+  compass replaces the marker added first.
+- 11 pins of The Below in Alfheim (a Nornir chest, its 3 bells and 7 chests)
+  moved to where they are.
+- Built from source commit `92a44b1f6b3af9ac214f0a722e87a110830350eb`
+  (build nearby-v58). [Release notes](releases/v1.1.0.md).
+
 ## 1.0.1 - Story-aware pins and fixes (2026-12-02)
 
 - Story-aware pins: items the story unlocks later (the red chests in the

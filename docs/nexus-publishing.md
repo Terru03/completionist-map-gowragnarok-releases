@@ -144,3 +144,14 @@ both packages and stopped at the missing page text, before any upload. Tag
   verified; main file version ID `29330331665035`, legacy file `651`.
 - This repository made public after the page was published (user request).
 
+## v1.1.0
+
+Release date 2026-12-22. Main ZIP 62,846,501 bytes, SHA-256
+`93f48f02e8169065f2ded8326361521f03f3266f839d14347a088f19d55b7b70`; custom icon
+tool ZIP 34,761,610 bytes, SHA-256
+`dfb0dfda45c7f9dbd3768117bf079796a40bf5f6da36c33970972a97d67a6d9c`. Built
+2026-12-22 (build nearby-v58) from the tree recorded in source commit
+`92a44b1f6b3af9ac214f0a722e87a110830350eb` (private source repository,
+branch `codex/registered-markers`). Before publishing,
+`verify-nexus-release.py v1.1.0` (simulated release) and
+`sync-nexus-description.py v1.1.0 --dry-run` passed locally on the exact ZIPs.

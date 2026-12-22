@@ -1,10 +1,10 @@
 # Completionist Map for God of War Ragnarök
 
-Current release: **[1.0.1](https://github.com/Terru03/completionist-map-gowragnarok-releases/releases/tag/v1.0.1)**: story-aware pins, moved pins, rune totem icons and a log size cap ([release notes](releases/v1.0.1.md)).
-[Download ZIP](https://github.com/Terru03/completionist-map-gowragnarok-releases/releases/download/v1.0.1/CompletionistMap-Ragnarok-1.0.1.zip) · [Nexus Mods](https://www.nexusmods.com/godofwarragnarok/mods/315?tab=files) · [Discord](https://discord.gg/URDc8uZmB)
+Current release: **[1.1.0](https://github.com/Terru03/completionist-map-gowragnarok-releases/releases/tag/v1.1.0)**: 19 new pins (Lost Lindwyrms, Seasonal Stags, Stew Ingredients, Lost Pages, the secret dragon) and several markers on the compass at once ([release notes](releases/v1.1.0.md)).
+[Download ZIP](https://github.com/Terru03/completionist-map-gowragnarok-releases/releases/download/v1.1.0/CompletionistMap-Ragnarok-1.1.0.zip) · [Nexus Mods](https://www.nexusmods.com/godofwarragnarok/mods/315?tab=files) · [Discord](https://discord.gg/URDc8uZmB)
 
-Collectibles on the world map, the compass and in the world: 707 markers.
-614 map pins in 14 families, and 93 Nornir puzzle parts (torches, bells, rune
+Collectibles on the world map, the compass and in the world: 726 markers.
+633 map pins in 19 families, and 93 Nornir puzzle parts (torches, bells, rune
 flippers, statues and rune totems) shown in the world near you. Every family has its own
 icon. Collected items drop off the map. A map filter, nearby markers and a
 settings menu are included. The mod only reads your progress: it never edits
@@ -12,7 +12,7 @@ your save.
 
 ## What is marked
 
-| Map pins (614) | | In the world only (93) | |
+| Map pins (633) | | In the world only (93) | |
 | --- | ---: | --- | ---: |
 | Wooden Chests | 162 | Nornir Torches | 39 |
 | Red Chests | 151 | Nornir Bells | 15 |
@@ -28,6 +28,11 @@ your save.
 | Buried Treasure | 14 | | |
 | Treasure Maps | 10 | | |
 | Nine Realms in Bloom | 9 | | |
+| Lost Lindwyrms | 6 | | |
+| Seasonal Stags | 4 | | |
+| Stew Ingredients | 4 | | |
+| Lost Pages | 4 | | |
+| Secret Dragon | 1 | | |
 
 The in-world parts are the pieces of Nornir chest puzzles; they drop off when
 their Nornir chest is opened.
@@ -51,7 +56,10 @@ Buttons are named as on a PlayStation controller: `[Triangle]` is Y on Xbox,
   the game's own Go to Journal). **`[D-pad Left]`:** hide or show the Kratos
   icon.
 - **`[Triangle]` on a pin:** Add to Compass, at any distance; it drops off
-  once collected.
+  once collected. Several markers can be tracked at once, 5 by default (a
+  setting, 1 to 20). The text at the cursor counts them, for example "Add to
+  Compass 2/5"; when the compass is full, a new marker replaces the one added
+  first. `[Triangle]` on a tracked marker removes only that one.
 - **Nearby markers:** `[Triangle]` with no pin under the cursor cycles 100 m,
   100 m + compass, Off. Uncollected items within that distance show their icon
   in the world (and on the compass bar). The distance is a setting.
@@ -69,7 +77,7 @@ and not while you play as Atreus. Map pins show in any case.
 - **Stone with background:** the stone glyphs on coloured badges with a dark
   border.
 - **Your own icons:** 256x256 PNGs, with the small custom icon tool download
-  (`CompletionistMap-Ragnarok-1.0.1-custom-icon-tool.zip`). Choose them in the
+  (`CompletionistMap-Ragnarok-1.1.0-custom-icon-tool.zip`). Choose them in the
   settings menu, which builds them right away. Change a PNG later and the next
   game start builds and shows it.
 
@@ -78,9 +86,9 @@ Choose the style in the settings menu; it shows from the next game start.
 ## Install or update (Windows)
 
 1. Close God of War Ragnarök.
-2. Extract `CompletionistMap-Ragnarok-1.0.1.zip` into its own new folder
+2. Extract `CompletionistMap-Ragnarok-1.1.0.zip` into its own new folder
    **outside** the game folder, for example
-   `Downloads\CompletionistMap-Ragnarok-1.0.1`.
+   `Downloads\CompletionistMap-Ragnarok-1.1.0`.
 3. Run `Install.bat` from that folder. It finds the game (Steam, Epic, other
    installers, any drive); choose the folder if it asks, and allow the
    administrator prompt if it appears.
@@ -125,4 +133,4 @@ Author: Terru03. Script Loader: GoWR-Script-Loader by Eiton (MIT).
 Thanks to Haneen, Discord tester, for testing, for ideas, for the badge design
 of Stone with background and for the stencil markers of the tester builds.
 
-[CHANGELOG](CHANGELOG.md) · Release notes: [1.0.1](releases/v1.0.1.md), [1.0.0](releases/v1.0.0.md)
+[CHANGELOG](CHANGELOG.md) · Release notes: [1.1.0](releases/v1.1.0.md), [1.0.1](releases/v1.0.1.md), [1.0.0](releases/v1.0.0.md)
